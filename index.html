@@ -10,13 +10,13 @@
 <header class="siteHeader"><div class="shell headerInner">
 <a class="brand" href="#home" aria-label="Rana Farrid home"><span class="brandMark">RF</span><span>Rana Farrid</span></a>
 <button class="menuToggle" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#journey">Journey</a><a href="#credentials">Credentials</a><a href="#github">GitHub</a><a class="navCTA" href="#contact">Contact ↗</a></nav>
+<nav id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#focus">Focus</a><a href="#journey">Journey</a><a href="#credentials">Credentials</a><a href="#github">GitHub</a><a class="navCTA" href="#contact">Contact ↗</a></nav>
 </div></header>
 <main id="home">
-<section class="hero shell">
+<section class="hero shell"><canvas id="networkCanvas" aria-hidden="true"></canvas>
 <div class="heroText"><div class="eyebrow"><span class="liveDot"></span> UET TAXILA · COMPUTER SCIENCE</div>
 <h1>Rana <span>Farrid</span></h1>
-<p class="role">AI &amp; Robotics <span> / </span> Computer Science</p>
+<p class="role">AI &amp; Robotics <span> / </span> Computer Science</p><div class="focusTicker" aria-hidden="true"><span class="tickerLabel">FOCUS</span><span id="focusText">Intelligent systems</span></div>
 <p class="heroIntro">A Computer Science undergraduate exploring intelligent systems through software, robotics and hands-on engineering.</p>
 <div class="heroActions"><a class="primary" href="#projects">Explore projects ↗</a><a class="secondary" href="#contact">Connect</a><a class="textLink" href="Rana-Farrid-CV.docx" download>Download CV ↓</a></div>
 <div class="heroSocial"><a href="https://github.com/ranafarrid" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/farrid/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
@@ -28,6 +28,7 @@
 </div>
 <div class="heroBottom"><span>PORTFOLIO / 2027</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
 </section>
+<div class="shell overviewBar" id="overviewBar" aria-label="Portfolio overview"></div>
 <section id="about" class="section shell">
 <div class="sectionLabel">01 / PROFILE</div><h2>About me</h2>
 <div class="aboutLayout"><div><p class="lead">Learning through building intelligent systems.</p><p>I am a BS Computer Science student at the University of Engineering and Technology, Taxila. My current focus is artificial intelligence, robotics and practical software development.</p><p>My work combines university coursework with independent exploration of Linux, programming languages and computer architecture. I use AI tools to support research and prototyping, while reviewing and understanding the resulting work.</p></div>
@@ -35,18 +36,18 @@
 </section>
 <section id="skills" class="section shell"><div class="sectionLabel">02 / TECHNICAL SKILLS</div><h2>Technical toolkit</h2><p class="sectionIntro">Programming and systems experience, with emerging areas of study clearly separated.</p><div id="skillGrid" class="cardGrid"></div></section>
 <section id="projects" class="section shell"><div class="sectionLabel">03 / SELECTED WORK</div><h2>Projects &amp; case studies</h2><p class="sectionIntro">Explore public applications and interactive reference implementations. Private university work is listed separately.</p>
+<div class="projectTools"><label for="projectSearch">Search projects</label><input id="projectSearch" type="search" placeholder="Search by project, technology or field"><span id="resultCount" role="status"></span></div>
 <div class="filters" role="group" aria-label="Filter projects"><button data-filter="all" aria-pressed="true">All work</button><button data-filter="public" aria-pressed="false">Public projects</button><button data-filter="private" aria-pressed="false">Private work</button></div>
 <div id="projectGrid" class="projectGrid"></div>
 <a class="textLink labLink" href="lab.html">Open engineering lab →</a>
 </section>
-<section id="experience" class="section shell"><div class="sectionLabel">04 / PRACTICAL EXPERIENCE</div><h2>Academic &amp; independent work</h2>
-<p class="sectionIntro">A record of hands-on learning, coursework and independent projects. No formal employment is listed.</p>
+<section id="focus" class="section shell"><div class="sectionLabel">04 / TECHNICAL FOCUS</div><h2>Areas of practice</h2>
+<p class="sectionIntro">A high-level view of technical interests. Private academic work and project materials are kept confidential.</p>
 <div class="experienceGrid">
-<article class="panel"><div class="cardLabel">ACADEMIC PRACTICE</div><h3>Computer science coursework</h3><p>Computer science study through matriculation, ICS and BS Computer Science at UET Taxila. Current coursework includes programming, databases and Computer Organization &amp; Assembly Language.</p><p>Practised C++ to assembly conversion, x86 and AVR instructions, ATmega32 registers, data transfer, arithmetic, I/O, logic and branching through lab exercises.</p></article>
-<article class="panel"><div class="cardLabel">SYSTEMS PRACTICE</div><h3>Linux &amp; troubleshooting</h3><p>Installed and used Linux to explore operating systems and command-line workflows. Investigated software and laptop hardware issues through observation, diagnosis and practical troubleshooting.</p><p>These activities are independent learning and technical practice.</p></article>
-<article class="panel"><div class="cardLabel">PROJECT DEVELOPMENT</div><h3>Software projects</h3><p>Built and explored web applications and programming projects through coursework and independent work. ReVora investigates local file recovery using disk images and file signatures.</p><p>Interactive engineering lab demonstrations cover path planning, sensor analysis, image inspection, PID control and retrieval. They are reference implementations.</p><a class="textLink" href="#projects">Explore case studies →</a></article>
-</div><div class="panel accountPanel"><div><div class="cardLabel">GITHUB ACCOUNT</div><h3>Joined September 2022</h3><p>Account creation date from GitHub public profile metadata.</p></div><a class="secondary" href="https://github.com/ranafarrid" target="_blank" rel="noopener">GitHub profile ↗</a></div>
-</section>
+<article class="panel"><div class="cardLabel">SYSTEMS</div><h3>Software troubleshooting</h3><p>Investigating application behaviour, isolating faults and checking fixes through a structured diagnostic process.</p></article>
+<article class="panel"><div class="cardLabel">HARDWARE</div><h3>Hardware troubleshooting</h3><p>Exploring laptop hardware issues, identifying symptoms and evaluating possible causes safely.</p></article>
+<article class="panel"><div class="cardLabel">INTELLIGENT SYSTEMS</div><h3>AI &amp; robotics</h3><p>Exploring path planning, sensor analysis, computer vision and control through interactive reference implementations.</p><a class="textLink" href="lab.html">Open engineering lab →</a></article>
+</div></section>
 <section id="journey" class="section shell"><div class="sectionLabel">05 / EDUCATION &amp; INVOLVEMENT</div><h2>Learning journey</h2><div id="timeline" class="timeline"></div></section>
 <section id="credentials" class="section shell"><div class="sectionLabel">06 / CREDENTIALS</div><h2>Certifications</h2><div class="panel credentialPanel"><div class="credentialIcon">◇</div><div><h3>Credential record</h3><p>No verified certifications have been added yet. Issuer, completion date and verification links will appear here when available.</p></div></div></section>
 <section id="github" class="section shell"><div class="sectionLabel">07 / OPEN SOURCE</div><h2>GitHub activity</h2><p class="sectionIntro">Public repositories from the ranafarrid account.</p><div id="githubPanel" class="panel"><p role="status">Loading public repository information…</p></div><div class="heroActions"><a class="textLink" href="https://github.com/ranafarrid" target="_blank" rel="noopener">Visit GitHub profile ↗</a><a class="textLink" href="https://github.com/ranafarrid/rana-farrid-portfolio" target="_blank" rel="noopener">Portfolio source ↗</a></div></section>
@@ -56,5 +57,5 @@
 </section>
 </main><footer class="shell"><span>© 2027 Rana Farrid</span><a href="#home">Back to top ↑</a></footer>
 <dialog id="caseStudy" aria-labelledby="caseTitle"><button id="closeCase" class="close" aria-label="Close case study">×</button><div id="caseContent"></div></dialog>
-<script type="module" src="main.js"></script>
+<script type="module" src="main.js"></script><script type="module" src="network.js"></script>
 </body></html>
