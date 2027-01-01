@@ -4,7 +4,7 @@
 <meta name="description" content="Rana Farrid — Computer Science undergraduate at UET Taxila, exploring AI, robotics and software engineering.">
 <meta name="theme-color" content="#110d12">
 <title>Rana Farrid | AI & Robotics</title>
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="contacts.css"><link rel="stylesheet" href="visualizer.css">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="contacts.css"><link rel="stylesheet" href="visualizer.css"><link rel="stylesheet" href="feedback.css">
 </head><body>
 <div class="progress" aria-hidden="true"></div>
 <header class="siteHeader"><div class="shell headerInner">
@@ -64,9 +64,34 @@
 <section id="github" class="section shell"><div class="sectionLabel">07 / OPEN SOURCE</div><h2>GitHub activity</h2><p class="sectionIntro">Public repositories from the ranafarrid account.</p><div id="githubPanel" class="panel"><p role="status">Loading public repository information…</p></div><div class="heroActions"><a class="textLink" href="https://github.com/ranafarrid" target="_blank" rel="noopener">Visit GitHub profile ↗</a><a class="textLink" href="https://github.com/ranafarrid/rana-farrid-portfolio" target="_blank" rel="noopener">Portfolio source ↗</a></div></section>
 <section id="resume" class="section shell"><div class="sectionLabel">08 / RESUME</div><h2>Professional CV</h2><div class="panel resumePanel"><div><h3>Rana Farrid</h3><p>Education, technical skills, selected projects and university societies.</p></div><a class="primary" href="Rana-Farrid-CV.docx" download>Download CV ↓</a></div></section>
 <section id="contact" class="section shell"><div class="sectionLabel">09 / CONTACT</div><h2>Connect with me</h2><p class="sectionIntro">For technical discussions and collaboration opportunities.</p>
-<div class="contactLinks"><a class="secondary" href="https://www.linkedin.com/in/farrid/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="secondary" href="https://github.com/ranafarrid" target="_blank" rel="noopener">GitHub ↗</a><a class="secondary" href="mailto:rfarriduddin@gmail.com">Gmail ↗</a><a class="secondary" href="https://wa.me/923495292723" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+<div class="contactLinks"><a class="secondary" href="https://www.linkedin.com/in/farrid/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="secondary" href="https://github.com/ranafarrid" target="_blank" rel="noopener">GitHub ↗</a><a class="secondary" href="mailto:rfarriduddin@gmail.com">Gmail ↗</a><a class="secondary" href="https://wa.me/923495292723" target="_blank" rel="noopener">WhatsApp ↗</a><a class="secondary" href="#feedback">Reviews &amp; suggestions ↓</a></div>
 </section>
+<section id="feedback" class="section shell">
+<div class="sectionLabel">10 / COMMUNITY FEEDBACK</div><h2>Reviews &amp; suggestions</h2>
+<p class="sectionIntro">Share your experience, suggest an improvement or start a technical conversation.</p>
+<div class="feedbackLayout">
+<div class="feedbackPanel"><h3>Share your feedback</h3>
+<form id="feedbackForm" class="feedbackForm">
+<fieldset><legend>Your rating</legend><div class="starPicker">
+<label><input type="radio" name="stars" value="1" required aria-label="1 star"><span aria-hidden="true">★</span></label>
+<label><input type="radio" name="stars" value="2" aria-label="2 stars"><span aria-hidden="true">★</span></label>
+<label><input type="radio" name="stars" value="3" aria-label="3 stars"><span aria-hidden="true">★</span></label>
+<label><input type="radio" name="stars" value="4" aria-label="4 stars"><span aria-hidden="true">★</span></label>
+<label><input type="radio" name="stars" value="5" aria-label="5 stars"><span aria-hidden="true">★</span></label>
+</div></fieldset>
+<label>Name (optional)<input name="name" maxlength="60" autocomplete="name" placeholder="Your name"></label>
+<label>Feedback type<select name="category"><option>Review</option><option>Suggestion</option><option>Collaboration</option></select></label>
+<label>Comment or message<textarea name="comment" maxlength="1500" placeholder="What worked well, or what could be improved?"></textarea></label>
+<label class="checkLabel"><input type="checkbox" name="publicComment"><span>Allow my comment and name to appear publicly after approval.</span></label>
+<p class="feedbackNote">Your rating is included in the public totals. Comments stay private unless you opt in and they are approved. WhatsApp opens with a message you can send to Rana.</p>
+<button type="submit" class="primary">Save &amp; open WhatsApp ↗</button>
+<p id="feedbackStatus" class="feedbackStatus" role="status"></p>
+<a id="feedbackWhatsApp" class="textLink" hidden target="_blank" rel="noopener">Open WhatsApp ↗</a>
+</form></div>
+<div class="feedbackPanel"><h3>Community ratings</h3><div id="ratingSummary" aria-live="polite"><p class="feedbackEmpty">Loading ratings…</p></div>
+<h3 style="margin-top:24px">Published comments</h3><div id="feedbackComments"><p class="feedbackEmpty">Loading comments…</p></div></div>
+</div></section>
 </main><footer class="shell"><span>© 2027 Rana Farrid</span><a href="#home">Back to top ↑</a></footer>
 <dialog id="caseStudy" aria-labelledby="caseTitle"><button id="closeCase" class="close" aria-label="Close case study">×</button><div id="caseContent"></div></dialog>
-<script type="module" src="main.js"></script><script type="module" src="network.js"></script><script type="module" src="visualizer.js"></script>
+<script type="module" src="main.js"></script><script type="module" src="network.js"></script><script type="module" src="visualizer.js"></script><script type="module" src="feedback.js"></script>
 </body></html>

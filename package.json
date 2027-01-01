@@ -1,0 +1,6 @@
+{
+  "name": "rana-farrid-portfolio",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@vercel/blob": "^2.3.0" }
+}
