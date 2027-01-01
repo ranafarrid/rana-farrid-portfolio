@@ -22,4 +22,10 @@ Portfolio information reflects the supplied education, skills, societies and ind
 
 ## Deployment
 
-The site is static and can be deployed to Vercel with the project root as the output directory. The included CV is available as a Word document.
+Deploy the project root to Vercel with Node.js functions enabled. The included CV is available as a Word document.
+
+## Feedback
+
+The feedback form saves ratings and comments in a private Vercel Blob store connected to the project. It then opens a prefilled WhatsApp chat for the visitor to send. Ratings are aggregated publicly. Comments are private unless the visitor opts in and the owner approves them.
+
+The owner moderation page is `/feedback-admin.html`. Use the production `FEEDBACK_ADMIN_KEY` environment variable from the Vercel project settings to access it. Keep this key private. The Blob store uses Vercel project authentication. The API requires the connected store and the moderation key.
