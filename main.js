@@ -40,8 +40,9 @@ function openCase(id,trigger,push){
  const p=projects.find(x=>x.id===id);if(!p)return;
  lastFocus=trigger||null;content.replaceChildren(el('div','cardLabel',p.status+' / '+p.type));
  const title=el('h2','',p.name);title.id='caseTitle';content.append(title,el('p','caseLead',p.summary),chips(p.tech));
- [['Problem',p.problem],['Approach',p.approach],['Limitations',p.limitations]].forEach(([h,t])=>{content.append(el('h3','',h),el('p','',t));});
+ (p.category==='private'?[['Confidential','Not publicly accessible. University project materials and source code are not published.']]:[['Problem',p.problem],['Approach',p.approach],['Limitations',p.limitations]]).forEach(([h,t])=>{content.append(el('h3','',h),el('p','',t));});
  const actions=el('div','caseActions');
+ const full=el('a','secondary','Full case study →');full.href='project.html?id='+encodeURIComponent(p.id);actions.append(full);
  if(p.live){const a=el('a','primary','Open live project ↗');a.href=p.live;if(p.live.startsWith('https:')){a.target='_blank';a.rel='noopener';}actions.append(a);}
  let source=p.id==='revora'?'https://github.com/ranafarrid/revora':sourceFiles[p.id]?'https://github.com/ranafarrid/rana-farrid-portfolio/blob/main/'+sourceFiles[p.id]:null;
  if(source){const a=el('a','secondary','View source ↗');a.href=source;a.target='_blank';a.rel='noopener';actions.append(a);}
@@ -82,3 +83,4 @@ if('IntersectionObserver' in window){
  const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>{if(a.hash==='#'+e.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}});},{rootMargin:'-20% 0px -65% 0px'});
  document.querySelectorAll('main section[id]').forEach(s=>observer.observe(s));
 }
+

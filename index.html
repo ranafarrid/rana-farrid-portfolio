@@ -4,13 +4,13 @@
 <meta name="description" content="Rana Farrid — Computer Science undergraduate at UET Taxila, exploring AI, robotics and software engineering.">
 <meta name="theme-color" content="#110d12">
 <title>Rana Farrid | AI & Robotics</title>
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="contacts.css">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="contacts.css"><link rel="stylesheet" href="visualizer.css">
 </head><body>
 <div class="progress" aria-hidden="true"></div>
 <header class="siteHeader"><div class="shell headerInner">
 <a class="brand" href="#home" aria-label="Rana Farrid home"><span class="brandMark">RF</span><span>Rana Farrid</span></a>
 <button class="menuToggle" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#focus">Focus</a><a href="#journey">Journey</a><a href="#credentials">Credentials</a><a href="#github">GitHub</a><a class="navCTA" href="#contact">Contact ↗</a></nav>
+<nav id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#visualizer">Visualizer</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#focus">Focus</a><a href="#journey">Journey</a><a href="#credentials">Credentials</a><a href="#github">GitHub</a><a class="navCTA" href="#contact">Contact ↗</a></nav>
 </div></header>
 <main id="home">
 <section class="hero shell"><canvas id="networkCanvas" aria-hidden="true"></canvas>
@@ -29,6 +29,17 @@
 <div class="heroBottom"><span>PORTFOLIO / 2027</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
 </section>
 <div class="shell overviewBar" id="overviewBar" aria-label="Portfolio overview"></div>
+<section id="visualizer" class="section shell">
+<div class="sectionLabel">INTERACTIVE SYSTEMS</div><h2>Engineering visualizer</h2>
+<p class="sectionIntro">Explore animated models of robotics, neural networks and motion planning. Drag the scene to rotate the view.</p>
+<div class="vizPanel">
+<div class="vizToolbar"><div class="vizTabs" role="group" aria-label="Visualization mode">
+<button data-viz="arm" aria-pressed="true">Robotic arm</button><button data-viz="neural" aria-pressed="false">Neural network</button><button data-viz="path" aria-pressed="false">Path planning</button>
+</div><span class="vizBadge"><i></i> LIVE SIMULATION</span></div>
+<div class="vizStage"><canvas id="vizCanvas" tabindex="0" role="img" aria-label="Interactive three dimensional engineering visualization. Use arrow keys to rotate."></canvas><div class="vizOverlay" aria-hidden="true"><span>RF / SYSTEMS VIEW</span><span id="vizReadout">ARM · 3D</span></div></div>
+<div class="vizControls"><p id="vizCaption" aria-live="polite">Articulated arm · joint motion and rigid links</p><div><label>Zoom <input id="vizZoom" type="range" min="65" max="145" value="100"></label><button id="vizPause" aria-pressed="false">Pause motion</button><button id="vizReset">Reset view</button></div></div>
+</div></section>
+
 <section id="about" class="section shell">
 <div class="sectionLabel">01 / PROFILE</div><h2>About me</h2>
 <div class="aboutLayout"><div><p class="lead">Learning through building intelligent systems.</p><p>I am a BS Computer Science student at the University of Engineering and Technology, Taxila. My current focus is artificial intelligence, robotics and practical software development.</p><p>My work combines university coursework with independent exploration of Linux, programming languages and computer architecture. I use AI tools to support research and prototyping, while reviewing and understanding the resulting work.</p></div>
@@ -49,7 +60,7 @@
 <article class="panel"><div class="cardLabel">INTELLIGENT SYSTEMS</div><h3>AI &amp; robotics</h3><p>Exploring path planning, sensor analysis, computer vision and control through interactive reference implementations.</p><a class="textLink" href="lab.html">Open engineering lab →</a></article>
 </div></section>
 <section id="journey" class="section shell"><div class="sectionLabel">05 / EDUCATION &amp; INVOLVEMENT</div><h2>Learning journey</h2><div id="timeline" class="timeline"></div></section>
-<section id="credentials" class="section shell"><div class="sectionLabel">06 / CREDENTIALS</div><h2>Certifications</h2><div class="panel credentialPanel"><div class="credentialIcon">◇</div><div><h3>Credential record</h3><p>No verified certifications have been added yet. Issuer, completion date and verification links will appear here when available.</p></div></div></section>
+<section id="credentials" class="section shell"><div class="sectionLabel">06 / CREDENTIALS</div><h2>Certifications</h2><div class="panel credentialPanel"><div class="credentialIcon">◇</div><div><div class="cardLabel">PUBLIC REGISTER</div><h3>No public credentials listed</h3><p>Certification records are displayed only when issuer and verification details can be confirmed.</p></div></div></section>
 <section id="github" class="section shell"><div class="sectionLabel">07 / OPEN SOURCE</div><h2>GitHub activity</h2><p class="sectionIntro">Public repositories from the ranafarrid account.</p><div id="githubPanel" class="panel"><p role="status">Loading public repository information…</p></div><div class="heroActions"><a class="textLink" href="https://github.com/ranafarrid" target="_blank" rel="noopener">Visit GitHub profile ↗</a><a class="textLink" href="https://github.com/ranafarrid/rana-farrid-portfolio" target="_blank" rel="noopener">Portfolio source ↗</a></div></section>
 <section id="resume" class="section shell"><div class="sectionLabel">08 / RESUME</div><h2>Professional CV</h2><div class="panel resumePanel"><div><h3>Rana Farrid</h3><p>Education, technical skills, selected projects and university societies.</p></div><a class="primary" href="Rana-Farrid-CV.docx" download>Download CV ↓</a></div></section>
 <section id="contact" class="section shell"><div class="sectionLabel">09 / CONTACT</div><h2>Connect with me</h2><p class="sectionIntro">For technical discussions and collaboration opportunities.</p>
@@ -57,5 +68,5 @@
 </section>
 </main><footer class="shell"><span>© 2027 Rana Farrid</span><a href="#home">Back to top ↑</a></footer>
 <dialog id="caseStudy" aria-labelledby="caseTitle"><button id="closeCase" class="close" aria-label="Close case study">×</button><div id="caseContent"></div></dialog>
-<script type="module" src="main.js"></script><script type="module" src="network.js"></script>
+<script type="module" src="main.js"></script><script type="module" src="network.js"></script><script type="module" src="visualizer.js"></script>
 </body></html>
